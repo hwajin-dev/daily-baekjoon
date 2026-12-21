@@ -17,7 +17,8 @@ daily-baekjoon/
 │   └── 2798.py
 ├── backtracking/     # 백트래킹
 │   └── 15649.py
-├── greedy/           # 그리디
+├── greedy/            # 그리디
+│   └── 11047.py
 ├── binary_search/    # 이분탐색
 ├── bfs_dfs/          # BFS · DFS
 └── dp/               # DP
@@ -34,3 +35,4 @@ daily-baekjoon/
 | 2026-12-17 | 시작! | - | 레포 생성 |
 | 2026-12-17 | 2798 | Bronze II | 완전탐색 (중첩 반복문) |
 | 2026-12-18 | 15649 | Silver III | 백트래킹 (순열) |
+| 2026-12-21 | 11047 | Silver IV | 그리디 (큰 동전부터) |
